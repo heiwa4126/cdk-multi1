@@ -23,7 +23,8 @@
 		"diff": "run-s diff:user2 diff:user1",
 		"destroy:user1": ". ./.env && AWS_PROFILE=\"$user1\" cdk destroy User1Stack",
 		"destroy:user2": ". ./.env && AWS_PROFILE=\"$user2\" cdk destroy User2Stack",
-		"destroy": "run-s destroy:user1 destroy:user2"
+		"destroy": "run-s destroy:user1 destroy:user2",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"@aws-sdk/client-s3": "^3.1183.0",
